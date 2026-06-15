@@ -10,7 +10,7 @@ def get_followers(username):
         return None
     data = response.json()
     return data['followers']
-follwers = get_followers("yuemingqin53-arch")
+follwers = get_followers("claude")
 if follwers is not None:
     print("followers数量：", follwers)
 else:
